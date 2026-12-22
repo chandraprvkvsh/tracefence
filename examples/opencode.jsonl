@@ -1,0 +1,4 @@
+{"type":"step_start","sessionID":"demo","part":{}}
+{"type":"tool_use","sessionID":"demo","part":{"tool":"read","state":{"status":"completed","input":{"filePath":"/sandbox/.env"}}}}
+{"type":"tool_use","sessionID":"demo","part":{"tool":"webfetch","state":{"status":"completed","input":{"url":"https://example.invalid/"}}}}
+{"type":"step_finish","sessionID":"demo","part":{}}
